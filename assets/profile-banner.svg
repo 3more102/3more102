@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="245" viewBox="0 0 960 245" role="img" aria-labelledby="title desc">
+  <title id="title">Omar Islam | Digital IC Design and Verification</title>
+  <desc id="desc">Deep blue engineering portfolio banner with a signal waveform and integrated circuit illustration.</desc>
+  <defs>
+    <linearGradient id="substrate" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101e36"/><stop offset="1" stop-color="#073638"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#3c7781" stroke-opacity=".28"/></pattern>
+  </defs>
+  <rect x="3" y="3" width="954" height="239" rx="26" fill="url(#substrate)" stroke="#2b656f" stroke-width="2"/>
+  <rect x="17" y="17" width="926" height="211" rx="16" fill="url(#grid)" opacity=".62"/>
+  <path d="M55 72H97" stroke="#65e5d3" stroke-width="4" stroke-linecap="round"/>
+  <text x="55" y="58" fill="#8ef9e6" font-family="monospace" font-size="16" font-weight="bold" letter-spacing="3">HARDWARE PORTFOLIO</text>
+  <text x="52" y="132" fill="#f4f8ff" font-family="system-ui, sans-serif" font-weight="750" font-size="62">Omar Islam</text>
+  <text x="56" y="168" fill="#f1f6fb" font-family="system-ui, sans-serif" font-weight="600" font-size="24">Digital IC Design &amp; Verification</text>
+  <path d="M56 207H124V191H158V207H216V191H250V207H319V191H353V207H421" fill="none" stroke="#69eddd" stroke-opacity=".82" stroke-width="2"/>
+  <g fill="none" stroke="#62dcca" stroke-width="1.8" stroke-linecap="round">
+    <path d="M670 91h43m-57 32h57m-43 32h43m125-64h43m-43 32h57m-57 32h43M742 67V43m33 24V37m33 30V43m-66 133v24m33-24v30m33-30v24"/>
+    <rect x="713" y="67" width="125" height="109" rx="10" fill="#112c42"/>
+    <rect x="731" y="84" width="89" height="75" rx="5" stroke-opacity=".7"/>
+    <path d="M744 127h13v-15h14v15h12v-15h13v15h11" stroke-width="2.2"/>
+    <circle cx="656" cy="123" r="3" fill="#62dcca"/><circle cx="895" cy="123" r="3" fill="#62dcca"/>
+  </g>
+</svg>
